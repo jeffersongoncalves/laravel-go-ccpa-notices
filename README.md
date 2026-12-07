@@ -2,6 +2,10 @@
 
 # Laravel Go CCPA Notices
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-ccpa-notices?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-ccpa-notices/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-ccpa-notices/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-ccpa-notices/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-ccpa-notices?style=flat-square)](LICENSE.md)
+
 CCPA/CPRA notices for [Laravel for Go](https://go.laravel.com): register each business or commercial purpose with the [laravel-go-ccpa](https://github.com/jeffersongoncalves/laravel-go-ccpa) models it uses, and get everything the privacy policy must disclose (Cal. Civ. Code §1798.130(a)(5); CCPA Regulations §7011): the categories collected, sensitive, sold and shared, per purpose with sources, recipients and retention. `PrivacyPolicy`, `NoticeAtCollection` and `OptOutLinks` render them in English or Spanish; `ccpa:notices` prints them and warns which links you must post.
 
 Go port of [jeffersongoncalves/laravel-ccpa-notices](https://github.com/jeffersongoncalves/laravel-ccpa-notices).
